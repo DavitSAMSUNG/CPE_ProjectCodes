@@ -3,10 +3,10 @@ using TMPro;
 using UnityEngine.UI;
 
 
-public class InventoryTrigger : MonoBehaviour
+public class Diagnosis_collect : MonoBehaviour
 {
-    public  Transform menuToCheck; // the object in the menu
-    public string itemTag = "Grabbable"; // the tag of the grabbed item
+    public  Transform menuToCheck;
+    public string itemTag = "Grabbable";
  
 
     private void OnTriggerEnter(Collider other)
@@ -40,3 +40,4 @@ public class InventoryTrigger : MonoBehaviour
         }
     }
 }
+
